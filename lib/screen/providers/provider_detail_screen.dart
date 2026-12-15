@@ -141,7 +141,12 @@ class _ProviderDetailScreenState extends State<ProviderDetailScreen> {
         label: Text(l10n.addFeeInterval),
       ),
       body: ListView(
-        padding: const EdgeInsets.fromLTRB(Space.page, 0, Space.page, 112),
+        padding: EdgeInsets.fromLTRB(
+          Space.page,
+          0,
+          Space.page,
+          112 + MediaQuery.paddingOf(context).bottom,
+        ),
         children: [
           Row(
             children: [

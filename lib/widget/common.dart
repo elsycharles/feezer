@@ -813,7 +813,13 @@ Future<T?> showAppSheet<T>(
       bottom: MediaQuery.viewInsetsOf(sheetContext).bottom,
     ),
     child: SingleChildScrollView(
-      padding: const EdgeInsets.fromLTRB(Space.page, 0, Space.page, Space.xl),
+      // Above the navigation bar; zero while the keyboard is open.
+      padding: EdgeInsets.fromLTRB(
+        Space.page,
+        0,
+        Space.page,
+        Space.xl + MediaQuery.paddingOf(sheetContext).bottom,
+      ),
       child: Column(
         mainAxisSize: MainAxisSize.min,
         crossAxisAlignment: CrossAxisAlignment.stretch,
