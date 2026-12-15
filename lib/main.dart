@@ -136,7 +136,7 @@ class FeezerApp extends StatelessWidget {
         final mediaQuery = MediaQuery.of(context);
         final dark = Theme.of(context).brightness == Brightness.dark;
         return AnnotatedRegion<SystemUiOverlayStyle>(
-          value: dark ? SystemUiOverlayStyle.light : SystemUiOverlayStyle.dark,
+          value: AppTheme.systemBars(dark: dark),
           child: MediaQuery(
             data: mediaQuery.copyWith(
               textScaler: mediaQuery.textScaler.clamp(maxScaleFactor: 1.3),

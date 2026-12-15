@@ -1,0 +1,3 @@
+• Full-screen display, behind the system bars
+• No more black navigation bar in light mode
+• Screen bottoms no longer hidden by the navigation bar

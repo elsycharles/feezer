@@ -169,7 +169,7 @@ class _Splash extends StatelessWidget {
     final dark = MediaQuery.platformBrightnessOf(context) == Brightness.dark;
     final background = dark ? const Color(0xFF0F1218) : Colors.white;
     return AnnotatedRegion<SystemUiOverlayStyle>(
-      value: dark ? SystemUiOverlayStyle.light : SystemUiOverlayStyle.dark,
+      value: AppTheme.systemBars(dark: dark),
       child: IgnorePointer(
         ignoring: !interactive,
         child: AbsorbPointer(

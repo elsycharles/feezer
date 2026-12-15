@@ -27,11 +27,11 @@ class HelpScreen extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(title: Text(l10n.helpAndSupport)),
       body: ListView(
-        padding: const EdgeInsets.fromLTRB(
+        padding: EdgeInsets.fromLTRB(
           Space.page,
           Space.sm,
           Space.page,
-          Space.xxl,
+          Space.xxl + MediaQuery.paddingOf(context).bottom,
         ),
         children: [
           SectionLabel(l10n.faq),
