@@ -23,6 +23,8 @@ import 'util/preference_util.dart';
 
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
+  // Behind the status and navigation bars on every Android version.
+  SystemChrome.setEnabledSystemUIMode(SystemUiMode.edgeToEdge);
   // The launch animation shows from the first frame; the app gets ready
   // meanwhile, then appears below it.
   runApp(
