@@ -1,5 +1,6 @@
 import 'package:flutter/cupertino.dart' show CupertinoPageTransitionsBuilder;
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 
 /// Spacing scale (4 pt grid), corner radii and motion durations.
 abstract final class Space {
@@ -117,6 +118,20 @@ abstract final class AppTheme {
 
   /// Tabular figures keep amounts aligned.
   static const List<FontFeature> tabular = [FontFeature.tabularFigures()];
+
+  /// Transparent system bars: the app draws behind them (edge to edge).
+  static SystemUiOverlayStyle systemBars({required bool dark}) {
+    final icons = dark ? Brightness.light : Brightness.dark;
+    return SystemUiOverlayStyle(
+      statusBarColor: Colors.transparent,
+      statusBarIconBrightness: icons,
+      statusBarBrightness: dark ? Brightness.dark : Brightness.light,
+      systemNavigationBarColor: Colors.transparent,
+      systemNavigationBarDividerColor: Colors.transparent,
+      systemNavigationBarIconBrightness: icons,
+      systemNavigationBarContrastEnforced: false,
+    );
+  }
 
   static ColorScheme _scheme(Brightness brightness) {
     final base = ColorScheme.fromSeed(
