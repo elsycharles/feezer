@@ -1,1 +1,3 @@
-• Affichage plein écran plus fiable sur toutes les versions d'Android
+• Affichage plein écran, sous les barres du système
+• Plus de barre de navigation noire en mode clair
+• Le bas des écrans n'est plus caché par la barre de navigation
