@@ -7,7 +7,7 @@ et [`metadata/android/en-US`](metadata/android/en-US) (anglais).
 
 | Élément | Valeur |
 | --- | --- |
-| Application | Feezer 1.1.2 (code de version 4) |
+| Application | Feezer 1.1.3 (code de version 5) |
 | Nom du package | `com.feezer` (définitif une fois l'app créée) |
 | Fichier à envoyer | `build/app/outputs/bundle/release/app-release.aab` |
 | Clé d'envoi | `~/.android/keystores/feezer-release.jks` (alias `feezer`) |
@@ -155,9 +155,9 @@ Google exige d'abord un **test fermé** :
 2. **Testeurs** : crée une liste d'au moins **12 adresses Gmail**, puis
    enregistre.
 3. **Créer une version** : accepte la **signature d'application par Google
-   Play**, envoie `app-release.aab`, nom de version `1.1.2 (4)`, notes de version
-   : [`changelogs/4.txt`](metadata/android/fr-FR/changelogs/4.txt) (fr-FR) et
-   [`changelogs/4.txt`](metadata/android/en-US/changelogs/4.txt) (en-US).
+   Play**, envoie `app-release.aab`, nom de version `1.1.3 (5)`, notes de version
+   : [`changelogs/5.txt`](metadata/android/fr-FR/changelogs/5.txt) (fr-FR) et
+   [`changelogs/5.txt`](metadata/android/en-US/changelogs/5.txt) (en-US).
 4. **Examiner la version › Lancer le déploiement**, puis envoie le lien
    d'inscription aux testeurs : ils doivent l'accepter et installer l'app.
 5. Attends que **12 testeurs** soient inscrits **pendant 14 jours d'affilée**,
